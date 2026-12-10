@@ -3,6 +3,16 @@
     SPDX-License-Identifier: CC-BY-4.0
 -->
 
+# SPIRV-Cross for MooGL
+
+This repository is the SPIRV-Cross that [MooGL](https://github.com/awkay/MooGL), an OpenGL 4.6 implementation on Apple's Metal, builds against. It is a fork of [BryanHaley/SPIRV-Cross](https://github.com/BryanHaley/SPIRV-Cross) (branch `mgl`), which is itself a fork of [KhronosGroup/SPIRV-Cross](https://github.com/KhronosGroup/SPIRV-Cross). All of that prior work is kept as it was; this fork's `main` branch adds one change on top of it:
+
+- MSL: each element of an array of textures gets its own `spvTexParam` record, including when the array is passed to a helper function or read as a global from one.
+
+The licensing is unchanged from the prior work: Apache-2.0 or MIT, at your option; see [LICENSE](LICENSE) and [LICENSES](LICENSES). The rest of this file is the upstream README.
+
+---
+
 # SPIRV-Cross
 
 SPIRV-Cross is a tool designed for parsing and converting SPIR-V to other shader languages.
